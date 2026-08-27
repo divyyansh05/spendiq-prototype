@@ -1,0 +1,17 @@
+# ============================================================
+# OPTIONAL / HEAVY — install AFTER core, one at a time.
+# A conflict in one of these must NOT block the others.
+# The setup script installs each separately and tolerates failure.
+# ============================================================
+
+# Spark — standalone, needs Java 17 (see setup script). Pinned for Py3.11 compatibility.
+pyspark==3.5.3
+
+# dbt on DuckDB — SQL transforms with no warehouse needed (TechTorch uses dbt)
+dbt-duckdb>=1.7
+
+# Local vector store — only if the task needs RAG / semantic search
+chromadb>=0.5
+
+# Notebook for quick data exploration
+jupyter>=1.0
